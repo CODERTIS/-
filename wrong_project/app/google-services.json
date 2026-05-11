@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "267196658963",
+    "project_id": "tzakos123asd",
+    "storage_bucket": "tzakos123asd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:267196658963:android:ba2780f3a85f91db3616e6",
+        "android_client_info": {
+          "package_name": "com.example.ehr_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-O0ixgUnZWt2GOs2etJdFeHSnBOW_AKk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
